@@ -3,7 +3,7 @@ console.log('Работа с API подключена');
 // Задача 1. Объекты и JSON
 
 const student = {
-    name: 'Максим',
+    name: 'Григорьев Максим',
     group: 'ИС-2к-25',
     age: 16,
     city: 'Чебоксары',
@@ -32,8 +32,9 @@ const postResult = document.querySelector('#post-result');
 loadPostBtn.addEventListener('click', function () {
 
     postResult.textContent = 'Загрузка...';
+    postResult.className = '';
 
-    fetch('https://jsonplaceholder.typicode.com/posts/1')
+    fetch('https://jsonplaceholder.org/posts/1')
         .then(response => {
             if (!response.ok) {
                 throw new Error('Ошибка HTTP: ' + response.status);
@@ -63,7 +64,7 @@ loadUsersBtn.addEventListener('click', function () {
     usersResult.textContent = 'Загрузка пользователей...';
     usersResult.className = '';
 
-    fetch('https://jsonplaceholder.typicode.com/users')
+    fetch('https://jsonplaceholder.org/users')
         .then(response => {
             if (!response.ok) {
                 throw new Error('Ошибка HTTP: ' + response.status);
@@ -128,6 +129,7 @@ loadProductsBtn.addEventListener('click', function () {
         })
         .then(data => {
             productsResult.textContent = '';
+            productsResult.className = '';
 
             for (const product of data.products) {
 
@@ -167,7 +169,7 @@ loadProductsBtn.addEventListener('click', function () {
         })
         .catch(error => {
             productsResult.textContent = 'Не удалось загрузить каталог';
-            usersResult.className = 'error';
+            productsResult.className = 'error';
             console.error(error);
         });
 

@@ -52,17 +52,16 @@ $('#load-btn').click(function () {
     $('#users').text('Загрузка...');
 
     $.ajax({
-        url: 'https://jsonplaceholder.typicode.com/users',
+        url: 'https://jsonplaceholder.org/users',
         method: 'GET',
 
-        success: function (data) {
-            const users = data.users;
+        success: function (users) {
             $('#users').empty();
             $('<p>').text('Всего пользователей: ' + users.length).appendTo('#users');
 
             for (const user of users) {
                 const card = $('<div>').addClass('card');
-                $('<h3>').text(user.firstName + ' ' + user.lastName).appendTo(card);
+                $('<h3>').text(user.firstname + ' ' + user.lastname).appendTo(card);
                 $('<p>').text('Email: ' + user.email).appendTo(card);
                 $('<p>').text('Телефон: ' + user.phone).appendTo(card);
                 $('<p>').text('Город: ' + user.address.city).appendTo(card);
@@ -71,29 +70,12 @@ $('#load-btn').click(function () {
         },
 
         error: function () {
-            // Если сеть блокирует внешний API, показываем тестовые данные
-            const users = [
-                { name: 'Иван Петров', email: 'ivan@example.com', phone: '+7 900 111-22-33', address: { city: 'Чебоксары' } },
-                { name: 'Анна Смирнова', email: 'anna@example.com', phone: '+7 900 444-55-66', address: { city: 'Москва' } },
-                { name: 'Дмитрий Соколов', email: 'dima@example.com', phone: '+7 900 777-88-99', address: { city: 'Казань' } }
-            ];
-
-            $('#users').empty();
-            $('<p>').text('Всего пользователей: ' + users.length).appendTo('#users');
-
-            for (const user of users) {
-                const card = $('<div>').addClass('card');
-                $('<h3>').text(user.name).appendTo(card);
-                $('<p>').text('Email: ' + user.email).appendTo(card);
-                $('<p>').text('Телефон: ' + user.phone).appendTo(card);
-                $('<p>').text('Город: ' + user.address.city).appendTo(card);
-                $('#users').append(card);
-            }
+            $('#users').text('Ошибка загрузки');
         }
     });
 
 });
-    
+
 // Шаг 6. Итоговое самостоятельное задание
 $('#course-btn').click(function () {
     $('#course-info')

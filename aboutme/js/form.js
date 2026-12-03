@@ -119,6 +119,13 @@ saveGroupBtn.addEventListener('click', function () {
 
 showGroupBtn.addEventListener('click', function () {
     const group = localStorage.getItem('studentGroup');
+    const deleteGroupBtn = document.querySelector('#delete-group');
+
+    deleteGroupBtn.addEventListener('click', function () {
+        localStorage.removeItem('studentGroup');
+        groupInput.value = '';
+        groupResult.textContent = 'Группа удалена';
+    });
 
     if (group === null) {
         groupResult.textContent = 'Группа не сохранена';

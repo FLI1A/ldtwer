@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Проверка форм</title>
+    <script src="../JS/form.js" defer></script>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 20px;
+            background-color: #ffffff;
+            color: #000000;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        body.dark {
+            background-color: #1e1e2e;
+            color: #cdd6f4;
+        }
+
+        form, .block {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input {
+            display: block;
+            margin-top: 4px;
+            margin-bottom: 10px;
+            padding: 6px;
+            width: 260px;
+        }
+
+        button {
+            padding: 6px 12px;
+            margin-right: 6px;
+            cursor: pointer;
+        }
+
+        .error {
+            color: #d32f2f;
+            font-weight: bold;
+        }
+
+        .success {
+            color: #2e7d32;
+            font-weight: bold;
+        }
+
+        body.dark .error {
+            color: #f38ba8;
+        }
+
+        body.dark .success {
+            color: #a6e3a1;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header"> 
+        <p>Учебный сайт студента ИС-2к-25</p>
+        <nav class="main-nav" aria-label="Главное меню"> 
+          <ul> 
+            <li><a href="form-lab.html">Form lab</a></li>
+            <li><a href="api-lab.html">Api lab</a></li>
+          </ul> 
+        </nav> 
+      </header>
+
+    <h1>Регистрация студента</h1>
+
+    <form id="registration-form" novalidate>
+        <label for="student-name">Имя</label>
+        <input type="text" id="student-name">
+
+        <label for="student-email">Email</label>
+        <input type="email" id="student-email">
+
+        <label for="student-password">Пароль</label>
+        <input type="password" id="student-password">
+
+        <button type="submit">Проверить данные</button>
+    </form>
+
+    <p id="result"></p>
+
+    <div class="block">
+        <h2>Настройки пользователя</h2>
+
+        <button id="save-name">Сохранить имя</button>
+        <button id="show-name">Показать имя</button>
+        <button id="delete-name">Удалить имя</button>
+
+        <p id="saved-result"></p>
+
+        <label for="student-group">Название группы</label>
+        <input type="text" id="student-group">
+        <button id="save-group">Сохранить группу</button>
+        <button id="show-group">Показать группу</button>
+
+        <p id="group-result"></p>
+    </div>
+
+    <div class="block">
+        <h2>Тема оформления</h2>
+        <button id="theme-btn">Переключить тему</button>
+        <p id="theme-result"></p>
+    </div>
+
+    <!-- Шаг 6. Самостоятельная итоговая часть -->
+    <div class="block">
+        <h2>Мои настройки</h2>
+        <label for="fav-lang">Любимый язык программирования</label>
+        <input type="text" id="fav-lang">
+
+        <button id="save-lang">Сохранить</button>
+        <button id="load-lang">Загрузить</button>
+        <button id="clear-lang">Очистить</button>
+
+        <p id="lang-result"></p>
+    </div>
+
+</body>
+
+</html>

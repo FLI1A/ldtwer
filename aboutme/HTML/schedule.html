@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Расписание - Григорьев Максим и Журавлёв Артём</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+    <p>Учебный сайт студента ИС-2к-25</p>
+    <nav class="main-nav">
+        <ul class="main-nav">
+          <li><a href="index.html">О нас</a></li>
+          <li><a href="hobby.html">Наши увлечения</a></li>
+          <li><a href="college.html">Наш колледж</a></li>
+          <li><a href="schedule.html" aria-current="page">Расписание</a></li>
+          <li><a href="application.html">Заявка</a></li>
+          <li><a href="club.html">Клуб</a></li>
+          <li><a href="styles-check.html">Проверка</a></li>
+          <li><a href="flex-lab.html">Flexbox</a></li>
+          <li><a href="grid-lab.html">CSS Grid</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="position-lab.html">Позиционирование</a></li>
+          <li><a href="responsive-lab.html">Адаптивная вёрстка</a></li>
+          <li><a href="form-style-lab.html">Формы</a></li>
+          <li><a href="project.html">Проект</a></li>
+        </ul>
+      </nav>
+    </header>
+    <h1>Мое учебное расписание</h1>
+    <p>Учебный пример, не официальное расписание группы.</p>
+
+    <table>
+        <caption>Занятия на два учебных дня</caption>
+        <thead>
+            <tr>
+                <th scope="col">День</th>
+                <th scope="col">Пара</th>
+                <th scope="col">Занятие</th>
+                <th scope="col">Кабинет</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th rowspan="3" scope="rowgroup">Понедельник</th>
+                <td>1</td>
+                <td>Учебная практика</td>
+                <td>400</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Учебная практика</td>
+                <td>400</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Учебная практика</td>
+                <td>400</td>
+            </tr>
+        </tbody>
+        <tbody>
+            <tr>
+                <th rowspan="3" scope="rowgroup">Вторник</th>
+                <td>1</td>
+                <td>Учебная практика</td>
+                <td>400</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Учебная практика</td>
+                <td>400</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Учебная практика</td>
+                <td>400</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th colspan="3" scope="row">Всего пар</th>
+                <td>6</td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <h2>Как читать расписание</h2>
+    <p>В таблице указаны занятия на понедельник и вторник, разделённые по дням недели.
+    Для каждой пары прописан её порядковый номер, название дисциплины и номер аудитории.
+    В нижней строке подведён общий итог количества занятий за эти два дня.</p>
+</body>
+</html>

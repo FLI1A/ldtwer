@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Заявка на учебный интенсив</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <p>Учебный сайт студента ИС-2к-25</p>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="index.html">О нас</a></li>
+            <li><a href="hobby.html">Наши увлечения</a></li>
+            <li><a href="college.html">Наш колледж</a></li>
+            <li><a href="schedule.html">Расписание</a></li>
+            <li><a href="application.html">Заявка</a></li>
+            <li><a href="club.html">Клуб</a></li>
+            <li><a href="styles-check.html">Проверка</a></li>
+            <li><a href="flex-lab.html">Flexbox</a></li>
+            <li><a href="grid-lab.html">CSS Grid</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="position-lab.html">Позиционирование</a></li>
+            <li><a href="responsive-lab.html">Адаптивная вёрстка</a></li>
+            <li><a href="form-style-lab.html" aria-current="page">Формы</a></li>
+            <li><a href="project.html">Проект</a></li>
+          </ul>
+        </nav>
+      </header>
+
+  <main class="page-container">
+    <h1>Заявка на учебный интенсив</h1>
+    <p id="form-help">Поля со звёздочкой обязательны.</p>
+
+    <form class="study-form" action="#" method="post" aria-describedby="form-help">
+      <div class="form-grid">
+        <div class="form-field">
+          <label for="full-name">Имя и фамилия *</label>
+          <input type="text" id="full-name" name="fullName" minlength="3" placeholder=" " required>
+          <small>Минимум 3 символа</small>
+        </div>
+        
+
+        <div class="form-field">
+          <label for="student-email">Электронная почта *</label>
+          <input id="student-email" name="student-email" type="email" required autocomplete="email" placeholder=" ">
+          <small>Пример: student@example.ru</small>
+        </div>
+
+        <div class="form-field">
+          <label for="course">Направление *</label>
+          <select id="course" name="course" required>
+            <option value="">Выберите направление</option>
+            <option value="html">HTML и CSS</option>
+            <option value="git">Git и GitHub</option>
+            <option value="project">Учебный проект</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="start-date">Дата начала *</label>
+          <input id="start-date" name="start-date" type="date" required>
+        </div>
+
+        <fieldset class="form-field form-field--wide">
+          <legend>Формат участия</legend>
+          <label class="choice"><input type="radio" name="format" value="class" checked> В аудитории</label>
+          <label class="choice"><input type="radio" name="format" value="online"> Онлайн</label>
+        </fieldset>
+
+        <fieldset class="form-field form-field--wide">
+          <legend>Уровень подготовки</legend>
+          <label class="choice"><input type="radio" name="level" value="beginner" checked> Начальный (с нуля)</label>
+          <label class="choice"><input type="radio" name="level" value="basic"> Базовый (знаю основы)</label>
+          <label class="choice"><input type="radio" name="level" value="advanced"> Продвинутый</label>
+        </fieldset>
+
+        <div class="form-field form-field--wide">
+          <label for="comment">Комментарий</label>
+          <textarea id="comment" name="comment" rows="5" maxlength="500"></textarea>
+        </div>
+
+        <label class="choice agreement form-field--wide">
+          <input type="checkbox" name="agreement" required>
+          Я проверил введённые данные *
+        </label>
+
+        <label class="choice agreement form-field--wide">
+          <input type="checkbox" name="reminders">
+          Согласен получать учебные напоминания
+        </label>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit">Отправить заявку</button>
+        <button type="reset" class="button-secondary">Очистить</button>
+
+        <button type="button" class="button-secondary" disabled>Сохранить черновик</button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="page-footer">
+    <p>Учебная практика Григорьев Максим УП.09</p>
+  </footer>
+</body>
+</html>

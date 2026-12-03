@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Итоговый учебный проект</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <p>Учебный сайт студента ИС-2к-25</p>
+        <nav class="main-nav" aria-label="Главное меню">
+          <ul>
+            <li><a href="index.html">О нас</a></li>
+            <li><a href="hobby.html">Наши увлечения</a></li>
+            <li><a href="college.html">Наш колледж</a></li>
+            <li><a href="schedule.html">Расписание</a></li>
+            <li><a href="application.html">Заявка</a></li>
+            <li><a href="club.html">Клуб</a></li>
+            <li><a href="styles-check.html">Проверка</a></li>
+            <li><a href="flex-lab.html">Flexbox</a></li>
+            <li><a href="grid-lab.html">CSS Grid</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="position-lab.html">Позиционирование</a></li>
+            <li><a href="responsive-lab.html">Адаптивная вёрстка</a></li>
+            <li><a href="form-style-lab.html">Формы</a></li>
+            <li><a href="project.html" aria-current="page">Проект</a></li>
+          </ul>
+        </nav>
+      </header>
+
+  <main id="top" class="page-container">
+    <section class="project-hero">
+      <div>
+        <p class="eyebrow">Итог учебного модуля</p>
+        <h1>Мой адаптивный учебный сайт</h1>
+        <p>Многостраничный веб-сайт для презентации учебных работ, каталога карточек и приёма заявок на обучение. Создан для студентов и преподавателей.</p>
+        <a class="button" href="#results">Посмотреть результат</a>
+      </div>
+      <img src="img/me.jpg" alt="Превью главной страницы учебного сайта на экране ноутбука">
+    </section>
+
+    <section id="results">
+      <h2>Что реализовано</h2>
+      <div class="result-grid">
+        <article>
+          <h3>HTML</h3>
+          <p>Семантическая структура, единая навигация и доступные элементы форм.</p>
+        </article>
+        <article>
+          <h3>CSS</h3>
+          <p>CSS-переменные, Flexbox, Grid, позиционирование и интерактивные состояния.</p>
+        </article>
+        <article>
+          <h3>Адаптивность</h3>
+          <p>Корректное отображение на телефоне (375px), планшете (768px) и компьютере (1200px).</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Этапы работы</h2>
+      <ol class="project-steps">
+        <li>Подготовка структуры и содержания.</li>
+        <li>Создание общего оформления.</li>
+        <li>Адаптация и тестирование.</li>
+      </ol>
+    </section>
+
+    <!-- Самостоятельная часть пары 20 -->
+    <section class="tech-stack" aria-labelledby="tech-title">
+      <h2 id="tech-title">Инструменты и стандарты разработки</h2>
+      <div class="tech-grid">
+        <article class="tech-card">
+          <h3>Редактор и контроль версий</h3>
+          <p>Разработка в VS Code с отслеживанием изменений через Git и GitHub.</p>
+        </article>
+        <article class="tech-card">
+          <h3>Валидация кода</h3>
+          <p>Проверка разметки и стилей по стандартам W3C без ошибок.</p>
+        </article>
+        <article class="tech-card">
+          <h3>Доступность (A11y)</h3>
+          <p>Навигация с клавиатуры, контрастные цвета и атрибуты ARIA.</p>
+        </article>
+      </div>
+      <p class="tech-action">
+        <a class="button-outline" href="form-style-lab.html">Подать заявку на курс</a>
+      </p>
+    </section>
+
+    <p class="back-to-top"><a href="#top">Наверх</a></p>
+  </main>
+
+  <footer class="page-footer">
+    <p>Автор: Григорьев Максим, группа ИС-2к-25.</p>
+  </footer>
+</body>
+</html>

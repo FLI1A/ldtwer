@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лаборатория CSS Grid</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <header class="site-header">
+        <p>Учебный сайт студента ИС-2к-25</p>
+        <nav class="main-nav" aria-label="Главное меню">
+          <ul>
+            <li><a href="index.html">О нас</a></li>
+            <li><a href="hobby.html">Наши увлечения</a></li>
+            <li><a href="college.html">Наш колледж</a></li>
+            <li><a href="schedule.html">Расписание</a></li>
+            <li><a href="application.html">Заявка</a></li>
+            <li><a href="club.html">Клуб</a></li>
+            <li><a href="styles-check.html">Проверка</a></li>
+            <li><a href="flex-lab.html">Flexbox</a></li>
+            <li><a href="grid-lab.html" aria-current="page">CSS Grid</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="position-lab.html">Позиционирование</a></li>
+            <li><a href="responsive-lab.html">Адаптивная вёрстка</a></li>
+            <li><a href="form-style-lab.html">Формы</a></li>
+            <li><a href="project.html">Проект</a></li>
+        </nav>
+      </header>
+      <main>
+        <h1>Лаборатория CSS Grid</h1> 
+ 
+        <p class="lead"> 
+            На этой странице исследуется построение двумерных сеток с 
+помощью CSS Grid. 
+        </p> 
+ 
+        <section> 
+            <h2>Учебная сетка</h2> 
+            <p> 
+                Сетка содержит три столбца и шесть элементов. 
+                Последний элемент занимает всю ширину сетки. 
+            </p>
+            <div class="grid-demo"> 
+                <div class="grid-item">1</div> 
+                <div class="grid-item">2</div> 
+                <div class="grid-item">3</div> 
+                <div class="grid-item">4</div> 
+                <div class="grid-item">5</div> 
+                <div class="grid-item grid-item-total">6</div> 
+            </div> 
+        </section> 
+ 
+        <section> 
+            <h2>Именованные области</h2> 
+ 
+            <div class="area-demo"> 
+                <header class="area-head"> 
+                    <h3>Заголовок учебной области</h3> 
+
+                    <p> 
+                        Этот блок занимает всю верхнюю строку сетки. 
+                    </p> 
+                </header> 
+ 
+                <div class="area-main"> 
+                    <h3>Основное содержимое</h3> 
+ 
+                    <p> 
+                        Основная область занимает две доли свободного 
+                        пространства. 
+                    </p> 
+ 
+                    <p> 
+                        Здесь может находиться описание лабораторной 
+                        работы или учебный материал. 
+                    </p> 
+                </div> 
+ 
+                <aside class="area-side"> 
+                    <h3>Дополнительная область</h3> 
+                    <p> 
+                        Боковой блок занимает одну долю свободного 
+                        пространства. 
+                    </p> 
+                </aside> 
+            </div> 
+        </section>  
+    </main> 
+    <footer class="page-footer"> 
+        <p> 
+            Автор: Григорьев Максим. Учебная практика УП.09. 
+        </p> 
+    </footer> 
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лаборатория Flexbox — Григорьев Максим и Журавлёв Артём</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <p>Учебный сайт студента ИС-2к-25</p>
+    <nav class="main-nav" aria-label="Главное меню">
+      <ul>
+        <li><a href="index.html">О нас</a></li>
+            <li><a href="hobby.html">Наши увлечения</a></li>
+            <li><a href="college.html">Наш колледж</a></li>
+            <li><a href="schedule.html">Расписание</a></li>
+            <li><a href="application.html">Заявка</a></li>
+            <li><a href="club.html">Клуб</a></li>
+            <li><a href="styles-check.html">Проверка</a></li>
+            <li><a href="flex-lab.html" aria-current="page">Flexbox</a></li>
+            <li><a href="grid-lab.html">CSS Grid</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="position-lab.html">Позиционирование</a></li>
+            <li><a href="responsive-lab.html">Адаптивная вёрстка</a></li>
+            <li><a href="form-style-lab.html">Формы</a></li>
+            <li><a href="project.html">Проект</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1 id="top">Лаборатория Flexbox</h1>
+
+    <section>
+      <h2>Учебный flex-контейнер</h2>
+      <div class="flex-demo">
+        <div class="flex-item">Один</div>
+        <div class="flex-item">Два</div>
+        <div class="flex-item">Три</div>
+        <div class="flex-item">Четыре</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Панель действий</h2>
+      <div class="actions">
+        <p class="actions-status">Статус: лабораторная работа выполняется</p>
+        <div class="actions-buttons">
+          <a href="index.html" class="button-link">На главную</a>
+          <button type="button">Проверить работу</button>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Профиль студентов</h2>
+      <div class="profile-row">
+        <img class="profile-avatar" src="img/me.jpg" alt="Учебный аватар студентов" width="600">
+        <div class="profile-text">
+          <h3>Григорьев Максим и Журавлёв Артём</h3>
+          <p>Мы изучаем HTML, CSS и Git. На этой странице мы проверяем расположение элементов с помощью Flexbox.</p>
+        </div>
+        <a class="profile-link" href="hobby.html">Наши увлечения</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p><a href="#top">Наверх</a></p>
+    <p>Авторы: Григорьев Максим и Журавлёв Артём. Учебная практика УП.09.</p>
+  </footer>
+
+</body>
+</html>

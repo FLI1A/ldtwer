@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Учебная заявка — Григорьев Максим и Журавлёв Артём</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <p>Учебный сайт студента ИС-2к-25</p>
+    <nav class="main-nav" aria-label="Главное меню">
+      <ul>
+        <li><a href="index.html">О нас</a></li>
+            <li><a href="hobby.html">Наши увлечения</a></li>
+            <li><a href="college.html">Наш колледж</a></li>
+            <li><a href="schedule.html">Расписание</a></li>
+            <li><a href="application.html" aria-current="page">Заявка</a></li>
+            <li><a href="club.html">Клуб</a></li>
+            <li><a href="styles-check.html">Проверка</a></li>
+            <li><a href="flex-lab.html">Flexbox</a></li>
+            <li><a href="grid-lab.html">CSS Grid</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="position-lab.html">Позиционирование</a></li>
+            <li><a href="responsive-lab.html">Адаптивная вёрстка</a></li>
+            <li><a href="form-style-lab.html">Формы</a></li>
+            <li><a href="project.html">Проект</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1 id="top">Заявка на учебный кружок</h1>
+    <p class="lead">Это учебная форма. Вводите вымышленные данные. Заявка не сохраняется и не поступает организатору.</p>
+
+    <form action="application.html" method="get">
+      <p>
+        <label for="student">Учебное имя</label>
+        <input id="student" name="student" type="text" minlength="2" required>
+      </p>
+      <p>
+        <label for="email">Учебная почта</label>
+        <input id="email" name="email" type="email" placeholder="student@example.com" required>
+      </p>
+      <p>
+        <label for="phone">Телефон из 11 цифр</label>
+        <input id="phone" name="phone" type="tel" pattern="[0-9]{11}" required aria-describedby="phone-help">
+        <small id="phone-help">Без пробелов и знака плюс</small>
+      </p>
+      <p>
+        <label for="date">Желаемая дата занятия</label>
+        <input id="date" name="date" type="date" required>
+      </p>
+
+      <fieldset>
+        <legend>Формат занятий</legend>
+        <p>
+          <input id="offline" type="radio" name="format" value="offline" required>
+          <label for="offline">В колледже</label>
+        </p>
+        <p>
+          <input id="online" type="radio" name="format" value="online">
+          <label for="online">Дистанционно</label>
+        </p>
+      </fieldset>
+
+      <p>
+        <label for="topic">Направление</label>
+        <select id="topic" name="topic" required>
+          <option value="">Выберите направление</option>
+          <option value="html">HTML</option>
+          <option value="git">Git</option>
+          <option value="css">CSS</option>
+        </select>
+      </p>
+      <p>
+        <input id="reminder" name="reminder" type="checkbox" value="yes">
+        <label for="reminder">Добавить учебное напоминание</label>
+      </p>
+
+      <p>
+        <label for="comment">Чему хотите научиться</label>
+        <textarea id="comment" name="comment" rows="4" maxlength="300" required></textarea>
+      </p>
+      <button type="submit">Отправить учебный пример</button>
+      <button type="reset">Сбросить поля</button>
+    </form>
+  </main>
+
+  <footer class="page-footer">
+    <p><a href="#top">Наверх</a></p>
+    <p>Автор: Григорьев Максим и Журавлёв Артём. Учебная практика УП.09.</p>
+  </footer>
+
+</body>
+</html>

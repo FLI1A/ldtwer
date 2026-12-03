@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Работа с API</title>
+    <script src="../js/api.js" defer></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 15px;
+        }
+
+        .card {
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            background: #f7f7f7;
+        }
+
+        /* Самостоятельно: изменённый цвет заголовков карточек */
+        .card h3 {
+            color: #1a56db;
+            margin-top: 0;
+        }
+
+        /* Самостоятельно: изменённое оформление карточек товаров */
+        .product-card {
+            border-left: 5px solid #10b981;
+            background: #f0fdf4;
+        }
+
+        button {
+            padding: 10px;
+            margin-bottom: 15px;
+            cursor: pointer;
+        }
+
+        .error {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header"> 
+        <p>Учебный сайт студента ИС-2к-25</p>
+        <nav class="main-nav" aria-label="Главное меню"> 
+          <ul> 
+            <li><a href="form-lab.html">Form lab</a></li>
+            <li><a href="api-lab.html">Api lab</a></li>
+          </ul> 
+        </nav> 
+      </header> 
+
+    <h1>Получение данных с сервера</h1>
+
+    <section>
+        <h2>1. Работа с JSON</h2>
+        <div id="json-result"></div>
+    </section>
+
+    <section>
+        <h2>2. Первый запрос fetch</h2>
+        <button id="load-post">Загрузить запись</button>
+        <div id="post-result"></div>
+    </section>
+
+    <section>
+        <h2>3. Список пользователей</h2>
+        <button id="load-users">Загрузить пользователей</button>
+        <div id="users-result"></div>
+    </section>
+
+    <section>
+        <h2>4. Каталог товаров</h2>
+        <button id="load-products">Загрузить товары</button>
+        <div id="products-result"></div>
+    </section>
+
+</body>
+
+</html>

@@ -46,6 +46,7 @@ loadPostBtn.addEventListener('click', function () {
         })
         .catch(error => {
             postResult.textContent = 'Ошибка загрузки данных';
+            postResult.className = 'error';
             console.error(error);
         });
 
@@ -136,11 +137,16 @@ loadProductsBtn.addEventListener('click', function () {
                 const title = document.createElement('h3');
                 title.textContent = product.title;
 
-                // Самостоятельно: изображение товара
+                // Самостоятельно (усложнение): изображение товара
                 const image = document.createElement('img');
                 image.src = product.thumbnail;
                 image.alt = product.title;
                 image.width = 150;
+
+                image.onerror = function () {
+                    this.onerror = null;
+                    this.src = '../img/me.jpg';
+                };
 
                 // Самостоятельно: категория, описание, рейтинг
                 const category = document.createElement('p');
@@ -161,6 +167,7 @@ loadProductsBtn.addEventListener('click', function () {
         })
         .catch(error => {
             productsResult.textContent = 'Не удалось загрузить каталог';
+            usersResult.className = 'error';
             console.error(error);
         });
 

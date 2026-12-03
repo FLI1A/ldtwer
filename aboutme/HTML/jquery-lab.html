@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практика jQuery</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="../js/jquery-lab.js" defer></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 650px;
+            margin: 30px auto;
+            padding: 15px;
+        }
+
+        section {
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+
+        button, input {
+            padding: 8px;
+            margin: 5px;
+        }
+
+        #info-box {
+            background: lightblue;
+            padding: 15px;
+        }
+
+        /* Самостоятельно: изменённый фон карточек (Задача 4) */
+        .card {
+            border: 1px solid #aaa;
+            padding: 10px;
+            margin: 10px 0;
+            background: #f0f8ff;
+        }
+
+        /* Итоговое задание: скрытый блок информации о курсе */
+        #course-info {
+            display: none;
+            background: #eef9f0;
+            border: 1px solid #8bc34a;
+            padding: 12px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header"> 
+        <p>Учебный сайт студента ИС-2к-25</p>
+        <nav class="main-nav" aria-label="Главное меню"> 
+          <ul> 
+            <li><a href="form-lab.html">Form lab</a></li>
+            <li><a href="api-lab.html">Api lab</a></li>
+            <li><a href="jquery-lab.html">Jquery lab</a></li>
+          </ul> 
+        </nav> 
+      </header>
+
+    <h1 id="title">Изучаем jQuery</h1>
+
+    <section>
+        <h2>Задача 1. Изменение текста</h2>
+        <p id="message">Исходный текст</p>
+        <button id="change-btn">Изменить текст</button>
+    </section>
+
+    <section>
+        <h2>Задача 2. Скрытие блока</h2>
+        <div id="info-box">Этот блок можно скрывать.</div>
+        <button id="hide-btn">Скрыть</button>
+        <button id="show-btn">Показать</button>
+        <!-- Самостоятельно: кнопка Переключить -->
+        <button id="toggle-btn">Переключить</button>
+    </section>
+
+    <section>
+        <h2>Задача 3. Приветствие</h2>
+        <input id="name-input" placeholder="Введите имя">
+        <button id="hello-btn">Поздороваться</button>
+        <p id="hello-result"></p>
+    </section>
+
+    <section>
+        <h2>Задача 4. AJAX</h2>
+        <button id="load-btn">Загрузить данные</button>
+        <div id="users"></div>
+    </section>
+
+    <!-- Шаг 6. Итоговое самостоятельное задание -->
+    <section>
+        <h2>Информация о курсе</h2>
+        <button id="course-btn">Показать / скрыть</button>
+        <div id="course-info"></div>
+    </section>
+
+</body>
+
+</html>

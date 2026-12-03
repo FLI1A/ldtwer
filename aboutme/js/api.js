@@ -119,6 +119,7 @@ const productsResult = document.querySelector('#products-result');
 loadProductsBtn.addEventListener('click', function () {
 
     productsResult.textContent = 'Загрузка товаров...';
+    productsResult.className = '';
 
     fetch('https://dummyjson.com/products?limit=6')
         .then(response => {
@@ -129,7 +130,6 @@ loadProductsBtn.addEventListener('click', function () {
         })
         .then(data => {
             productsResult.textContent = '';
-            productsResult.className = '';
 
             for (const product of data.products) {
 
